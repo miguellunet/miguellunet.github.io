@@ -117,9 +117,16 @@
   ],
   "publications": [
     {
-      "authors": "Lunet, M., Buisman, M., Neves-Moreira, F., Amorim, P",
+      "authors": "Dankers, D., Lunet, M., Oskay, Ö.",
+      "title": "Faster Car Doesn’t Always Win! The Impact of Pit Stop Strategy and Regulation on F1 Performance",
+      "venue": "ORMS Tomorrow (INFORMS)",
+      "year": "2026",
+      "url": "https://www.informs.org/Publications/OR-MS-Tomorrow/ORMSTMW_FW26"
+    },
+    {
+      "authors": "Lunet, M.",
       "title": "The Human Factor - Why Do People Ignore Algorithms?",
-      "venue": "Magazine (INFORMS)",
+      "venue": "Analytics Magazine (INFORMS)",
       "year": "2026",
       "url": "https://pubsonline.informs.org/do/10.1287/LYTX.2026.03.12/full/",
       "doi": "https://doi.org/10.1287/LYTX.2026.03.12"
@@ -157,6 +164,14 @@
     }
   ],
   "communications": [
+    {
+      "authors": "Lunet, M., Schrotenboer A., Neves-Moreira, F., Amorim, P.",
+      "title": "Routing and Scheduling Offshore Maintenance Operations with Crew Splitting and Transfers",
+      "venue": "IEMS '27 - 18th Industrial Engineering and Management Symposium",
+      "location": "Porto, Portugal",
+      "type": "Oral presentation (15 minutes)",
+      "year": "2027"
+    },
     {
       "authors": "Lunet, M., Buisman M., Neves-Moreira, F., Amorim, P.",
       "title": "When to Age and When to Sell? Sequential Inventory Decisions Under Uncertainty in Port Wine",
@@ -196,20 +211,6 @@
       "location": "Porto, Portugal",
       "type": "Oral presentation (7 minutes)",
       "year": "2023"
-    }
-  ],
-  "ongoingWork": [
-    {
-      "authors": "Lunet, M., Schrotenboer, A., Neves-Moreira, F., Amorim, P.",
-      "title": "Routing and Scheduling Offshore Maintenance Operations with Crew Splitting and Transfers",
-      "status": "Manuscript under preparation",
-      "year": "2026"
-    },
-    {
-      "authors": "Lunet, M., Neves-Moreira, F., Amorim, P.",
-      "title": "A Review and Tutorial on Sequential Decision-Making for the Online Facility Assignment Problem",
-      "status": "Manuscript under revision",
-      "year": "2025"
     }
   ],
   "attendedConferencesWorkshops": [
