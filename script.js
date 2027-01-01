@@ -16,7 +16,6 @@ const el = {
   publicationsList: document.querySelector("#publications-list"),
   communicationsList: document.querySelector("#communications-list"),
   serviceList: document.querySelector("#service-list"),
-  ongoingList: document.querySelector("#ongoing-list"),
   musicList: document.querySelector("#music-list"),
   musicIntro: document.querySelector("#music-intro"),
   yearRangeFilter: document.querySelector("#year-range-filter"),
@@ -147,7 +146,6 @@ function renderSite(data) {
   renderTimeline(el.professionalList, data.professionalExperience || []);
   renderTimeline(el.teachingList, data.teaching || []);
   renderPublications(data.publications || []);
-  renderOngoingWork(data.ongoingWork || []);
   renderCommunications(data.communications || []);
   renderTimeline(el.serviceList, data.academicService || []);
   renderMusic(data.musicAlbums || []);
@@ -365,23 +363,6 @@ function renderCommunications(communications) {
     
     li.textContent = parts.filter(Boolean).join(", ");
     el.communicationsList.appendChild(li);
-  });
-}
-
-function renderOngoingWork(works) {
-  el.ongoingList.innerHTML = "";
-
-  works.forEach((work) => {
-    const li = document.createElement("li");
-    const parts = [];
-    
-    if (work.authors) parts.push(work.authors);
-    if (work.title) parts.push(`"${work.title}"`);
-    if (work.status) parts.push(`(${work.status})`);
-    if (work.year) parts.push(work.year);
-    
-    li.textContent = parts.filter(Boolean).join(", ");
-    el.ongoingList.appendChild(li);
   });
 }
 
